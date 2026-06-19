@@ -1,13 +1,13 @@
 from __future__ import unicode_literals
 from django.db import models
-from django.contrib.gis.db import models
+# from django.contrib.gis.db import models
 
 
 # Create your models here.
 class Areas(models.Model):
     name = models.CharField(max_length=20)
-    location = models.PointField(srid=4326)
-    objects = models.GeoManager()
+    location = models.CharField(max_length=255) # models.PointField(srid=4326)
+    # objects = models.GeoManager()
 
     def __unicode__(self):
         return self.name
@@ -25,7 +25,7 @@ class Countries(models.Model):
     region = models.IntegerField()
     lon = models.FloatField()
     lat = models.FloatField()
-    geom = models.MultiPolygonField(srid=4326)
+    geom = models.TextField() # models.MultiPolygonField(srid=4326)
 
     def __unicode__(self):
         return self.Countries
