@@ -11,13 +11,13 @@ from rest_framework.views import APIView
 from rest_framework.response import Response
 
 
-send_mail(
-    'Subject here',
-    'Here is the message.',
-    'from@example.com',
-    ['to@example.com'],
-    fail_silently=True,
-)
+# send_mail(
+#     'Subject here',
+#     'Here is the message.',
+#     'from@example.com',
+#     ['to@example.com'],
+#     fail_silently=True,
+# )
 
 
 """""
